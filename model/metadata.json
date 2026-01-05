@@ -1,0 +1,11 @@
+{
+  "feature_order": [
+    "age",
+    "is_female",
+    "smoker",
+    "missing_teeth",
+    "filled_teeth",
+    "income_poverty_ratio"
+  ],
+  "threshold": 0.10
+}
